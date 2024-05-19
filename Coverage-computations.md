@@ -85,7 +85,7 @@ You can specify input for which the k-mers are counted for and vectors are gener
 
 This decides the size of the vector. Bin size is the width of a histogram index. For example, `--bin-size 10` creates a histogram of each index holding 10 counts, first being from `0-9`, second `10-19`, and so on. Here, `--bin-count 15` would limit the captured count to 15 bins. Maximum coverage meaningfully captured will be $15\times10=150$. Higher coverage k-mers will be counted into the last bin.
 
-### Max memory
+### Memory
 
 This is the maximum memory used for k-mer counting. This value is in GB and it it used to decide on the number of chunks for k-mer counting. The algorithm is similar to that of DSK, but not exactly. But this gets the required input for coverage histogram creation in one-shot and in correct formatting.
 

@@ -44,7 +44,7 @@ Options:
 
 1. [Composition computations (`comp`)](./Composition-computations)
 2. [Coverage computations (`cov`)](./Coverage-computations)
-3. [Minimiser computations (`min`)](./)
+3. [Minimiser computations (`min`)](./Minimiser-computations)
 4. [K-mer counting (`ctr`)](./K-mer-counter)
 
 # Citations
