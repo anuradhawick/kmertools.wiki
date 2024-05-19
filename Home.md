@@ -42,7 +42,31 @@ Options:
 
 # Modes
 
-1. Composition computations (`comp`)
-2. Coverage computations (`cov`)
-3. Minimiser computations (`min`)
-4. K-mer counting (`ctr`)
+1. [Composition computations (`comp`)](./Composition-computations)
+2. [Coverage computations (`cov`)](./Coverage-computations)
+3. [Minimiser computations (`min`)](./)
+4. [K-mer counting (`ctr`)](./K-mer-counter)
+
+# Citations
+
+```bib
+@article{wickramarachchi2020metabcc,
+  title={Metabcc-lr: meta genomics b inning by c overage and c omposition for l ong r eads},
+  author={Wickramarachchi, Anuradha and Mallawaarachchi, Vijini and Rajan, Vaibhav and Lin, Yu},
+  journal={Bioinformatics},
+  volume={36},
+  number={Supplement\_1},
+  pages={i3--i11},
+  year={2020},
+  publisher={Oxford University Press}
+}
+```
+
+## Authors
+
+* Anuradha Wickramarachchi [https://anuradhawick.com](https://anuradhawick.com)
+* Vijini Mallawaarachchi [https://vijinimallawaarachchi.com](https://vijinimallawaarachchi.com)
+
+## Support and contributions
+
+Please get in touch via author websites or GitHub issues. Thanks!
