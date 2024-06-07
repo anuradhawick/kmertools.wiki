@@ -80,7 +80,7 @@ Each entry corresponds to the position and normalised count. If you requested `-
 
 ### CGR Embedding of HIV virus
 
-Download [`NC_001802.1`](https://www.ncbi.nlm.nih.gov/nuccore/NC_001802.1?report=fasta) from NCBI. This is provided [here](./examples/NC_001802.1.fasta).
+Download [`NC_001802.1`](https://www.ncbi.nlm.nih.gov/nuccore/NC_001802.1?report=fasta) from NCBI. This is provided [here](./examples/cgr/NC_001802.1.fasta).
 
 ```shell
 kmertools comp cgr -i examples/cgr/NC_001802.1.fasta -o examples/cgr/NC_001802.1.cgr
