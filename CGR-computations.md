@@ -132,7 +132,7 @@ with open("NC_001802.1.k4.cgr") as cgr:
     data = list(map(eval, cgr.read().split()))
     df = pd.DataFrame(data, columns=["X", "Y", "Alpha"])
 
-    # Take the ceiling of X and Y values
+    # Take the floor of X and Y values
     df["X"] = np.floor(df["X"]).astype(int)
     df["Y"] = np.floor(df["Y"]).astype(int)
 
