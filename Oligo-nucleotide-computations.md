@@ -102,7 +102,7 @@ This option disables normalisation and returns the array of k-mer counts. This i
 
 ### K-mer count comparison of bacteria *Enterococcus faecalis* and *Pseudomonas aeruginosa*
 
-Download [`NZ_CP050491.1`](https://www.ncbi.nlm.nih.gov/nuccore/NZ_CP050491.1?report=fasta) and [`CP007224.1`](https://www.ncbi.nlm.nih.gov/nuccore/CP007224.1?report=fasta) from NCBI. These are provided [here](./examples/oligo/).
+Download [`NZ_CP050491.1`](https://www.ncbi.nlm.nih.gov/nuccore/NZ_CP050491.1?report=fasta) and [`CP007224.1`](https://www.ncbi.nlm.nih.gov/nuccore/CP007224.1?report=fasta) from NCBI. These are provided here; [[`NZ_CP050491.1`]](./examples/oligo/NZ_CP050491.1.fasta.gz) and [`CP007224.1`](./examples/oligo/CP007224.1.fasta.gz).
 
 Run `kmertools` to get k-mer counts in a `.csv` file with headers.
 
