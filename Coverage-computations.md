@@ -99,7 +99,7 @@ This disables normalisations and return vectors of counts.
 
 Download [`NC_001422.1`](https://www.ncbi.nlm.nih.gov/nuccore/NC_001422.1?report=fasta) and [`OR148954.1`](https://www.ncbi.nlm.nih.gov/nuccore/OR148954.1?report=fasta) from NCBI. These are provided here; [`NC_001422.1`](./examples/cov/NC_001422.1.fasta) and [`OR148954.1`](./examples/oligo/OR148954.1.fasta).
 
-Generate reads using InSilicoSeq. We will generate MiSeq reads with 50x coverage from `NC_001422.1` and 100x coverage from `OR148954.1` (The `coverage.txt` file can be found [here](.examples/cov/coverage.txt)). The generated read files are provided here; [`reads_R1.fastq`](./examples/cov/reads_R1.fastq) and [`reads_R2.fastq`](./examples/cov/reads_R2.fastq).
+Generate reads using [InSilicoSeq](https://insilicoseq.readthedocs.io/en/latest/) sequencing simulator. We will generate MiSeq reads with 50x coverage from `NC_001422.1` and 100x coverage from `OR148954.1` (The `coverage.txt` file can be found [here](./examples/cov/coverage.txt)). The generated read files are provided here; [`reads_R1.fastq`](./examples/cov/reads_R1.fastq) and [`reads_R2.fastq`](./examples/cov/reads_R2.fastq).
 
 ```shell
 iss generate --genomes examples/cov/*.fasta --coverage_file examples/cov/coverage.txt --model miseq --output examples/cov/reads --cpu 1 --seed 3
