@@ -102,7 +102,7 @@ Download [`NC_001422.1`](https://www.ncbi.nlm.nih.gov/nuccore/NC_001422.1?report
 Generate reads using [InSilicoSeq](https://insilicoseq.readthedocs.io/en/latest/) sequencing simulator. We will generate MiSeq reads with 50x coverage from `NC_001422.1` and 100x coverage from `OR148954.1` (The `coverage.txt` file can be found [here](./examples/cov/coverage.txt)). The generated read files are provided here; [`reads_R1.fastq`](./examples/cov/reads_R1.fastq) and [`reads_R2.fastq`](./examples/cov/reads_R2.fastq).
 
 ```shell
-iss generate --genomes examples/cov/*.fasta --coverage_file examples/cov/coverage.txt --model miseq --output examples/cov/reads --cpu 1 --seed 3
+iss generate --genomes examples/cov/*.fasta --coverage_file examples/cov/coverage.txt --model miseq --output examples/cov/reads --seed 3
 ```
 
 Run `kmertools` to get the k-mer counts and k-mer coverage histograms. We will give a bin size of 5 and bin count of 20.
