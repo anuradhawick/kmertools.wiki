@@ -108,9 +108,9 @@ Run `kmertools` to get k-mer counts in a `.csv` file with headers.
 
 ```shell
 # Enterococcus faecalis
-kmertools comp oligo -i examples/oligo/NZ_CP050491.1.fasta.gz -o examples/oligo/NZ_CP050491.1.csv -H -p csv
+kmertools comp oligo -H -p csv -i examples/oligo/NZ_CP050491.1.fasta.gz -o examples/oligo/NZ_CP050491.1.csv
 # Pseudomonas aeruginosa
-kmertools comp oligo -i examples/oligo/CP007224.1.fasta.gz -o examples/oligo/CP007224.1.csv -H -p csv
+kmertools comp oligo -H -p csv -i examples/oligo/CP007224.1.fasta.gz -o examples/oligo/CP007224.1.csv
 ```
 
 Load from python as follows ([script](./examples/oligo/oligo.1.py)).
