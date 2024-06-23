@@ -100,4 +100,47 @@ This option disables normalisation and returns the array of k-mer counts. This i
 
 ## Example application
 
-TDB
+### K-mer count comparison of bacteria *Enterococcus faecalis* and *Pseudomonas aeruginosa*
+
+Download [`NZ_CP050491.1`](https://www.ncbi.nlm.nih.gov/nuccore/NZ_CP050491.1?report=fasta) and [`CP007224.1`](https://www.ncbi.nlm.nih.gov/nuccore/CP007224.1?report=fasta) from NCBI. These are provided [here](./examples/oligo/).
+
+Run `kmertools` to get k-mer counts in a `.csv` file with headers.
+
+```shell
+# Enterococcus faecalis
+kmertools comp oligo -i examples/oligo/NZ_CP050491.1.fasta.gz -o examples/oligo/NZ_CP050491.1.csv -H -p csv
+# Pseudomonas aeruginosa
+kmertools comp oligo -i examples/oligo/CP007224.1.fasta.gz -o examples/oligo/CP007224.1.csv -H -p csv
+```
+
+Load from python as follows ([script](./examples/oligo/oligo.1.py)).
+
+```python
+import matplotlib.pyplot as plt
+import pandas as pd
+
+df_ef = pd.read_csv("examples/oligo/NZ_CP050491.1.csv")
+df_pa = pd.read_csv("examples/oligo/CP007224.1.csv")
+
+trimers = list(df_ef.columns)
+
+plt.figure(figsize=(10,3))
+
+plt.plot(trimers, df_ef.loc[0, :].values.tolist(), linewidth=1, color="blue", label="Enterococcus faecalis strain EGM183")
+plt.plot(trimers, df_pa.loc[0, :].values.tolist(), linewidth=1, color="red", label="Pseudomonas aeruginosa PA96")
+
+plt.title('Normalised 3-mer count comparison of NZ_CP050491.1 and CP007224.1')
+plt.ylabel('Normalised 3-mer counts')
+plt.xlabel('3-mers')
+plt.xticks(rotation=60)
+plt.legend()
+
+plt.savefig("examples/oligo/NZ_CP050491.1_CP007224.1_kmer_comp.png", dpi=150, format="png", bbox_inches='tight')
+plt.show()
+```
+
+The plot would be as follows.
+
+<p align="center">
+  <img src="./examples/oligo/NZ_CP050491.1_CP007224.1_kmer_comp.png" width="600"/>
+</p>
