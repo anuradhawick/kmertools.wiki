@@ -95,7 +95,7 @@ This disables normalisations and return vectors of counts.
 
 ## Example application
 
-### K-mer count comparison of viruses *Escherichia phage phiX174* and *Anellovirus*
+### K-mer coverage histogram comparison of viruses *Escherichia phage phiX174* and *Anellovirus*
 
 Download [`NC_001422.1`](https://www.ncbi.nlm.nih.gov/nuccore/NC_001422.1?report=fasta) and [`OR148954.1`](https://www.ncbi.nlm.nih.gov/nuccore/OR148954.1?report=fasta) from NCBI. These are provided here; [`NC_001422.1`](./examples/cov/NC_001422.1.fasta) and [`OR148954.1`](./examples/oligo/OR148954.1.fasta).
 
