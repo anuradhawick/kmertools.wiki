@@ -49,6 +49,10 @@ Options:
 
 # Citations
 
+Use the CFF citation in GitHub from the main repository. 
+
+Following is the citation for coverage histograms.
+
 ```bib
 @article{wickramarachchi2020metabcc,
   title={Metabcc-lr: meta genomics b inning by c overage and c omposition for l ong r eads},
