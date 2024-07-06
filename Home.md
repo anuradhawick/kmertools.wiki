@@ -49,9 +49,18 @@ Options:
 
 # Citations
 
-Use the CFF citation in GitHub from the main repository. 
+If you use the tool, please use the CFF citation in GitHub from the main repository or use the following.
 
-Following is the citation for coverage histograms.
+```bib
+@software{Wickramarachchi_kmertools_DNA_Vectorisation,
+  author = {Wickramarachchi, Anuradha and Mallawaarachchi, Vijini},
+  title = {{kmertools: DNA Vectorisation Tool}},
+  url = {https://github.com/anuradhawick/kmertools},
+  version = {0.1.0}
+}
+```
+
+Following is the citation for coverage histograms algorithm and original publication.
 
 ```bib
 @article{wickramarachchi2020metabcc,
@@ -63,6 +72,44 @@ Following is the citation for coverage histograms.
   pages={i3--i11},
   year={2020},
   publisher={Oxford University Press}
+}
+```
+
+Following is the citation for minimisers.
+
+```bib
+@article{10.1093/bioinformatics/bth408,
+  author = {Roberts, Michael and Hayes, Wayne and Hunt, Brian R. and Mount, Stephen M. and Yorke, James A.},
+  title = "{Reducing storage requirements for biological sequence comparison}",
+  journal = {Bioinformatics},
+  volume = {20},
+  number = {18},
+  pages = {3363-3369},
+  year = {2004},
+  month = {07},
+  issn = {1367-4803},
+  doi = {10.1093/bioinformatics/bth408},
+  url = {https://doi.org/10.1093/bioinformatics/bth408},
+  eprint = {https://academic.oup.com/bioinformatics/article-pdf/20/18/3363/48906547/bioinformatics\_20\_18\_3363.pdf},
+}
+```
+
+Following is the citation for the Chaos Game Representation.
+
+```bib
+@article{10.1093/nar/18.8.2163,
+  author = {Jeffrey, H.Joel},
+  title = "{Chaos game representation of gene structure}",
+  journal = {Nucleic Acids Research},
+  volume = {18},
+  number = {8},
+  pages = {2163-2170},
+  year = {1990},
+  month = {04},
+  issn = {0305-1048},
+  doi = {10.1093/nar/18.8.2163},
+  url = {https://doi.org/10.1093/nar/18.8.2163},
+  eprint = {https://academic.oup.com/nar/article-pdf/18/8/2163/7059915/18-8-2163.pdf},
 }
 ```
 
