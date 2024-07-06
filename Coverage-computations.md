@@ -97,7 +97,7 @@ This disables normalisations and return vectors of counts.
 
 ### K-mer coverage histogram comparison of viruses *Escherichia phage phiX174* and *Anellovirus*
 
-Download [`NC_001422.1`](https://www.ncbi.nlm.nih.gov/nuccore/NC_001422.1?report=fasta) and [`OR148954.1`](https://www.ncbi.nlm.nih.gov/nuccore/OR148954.1?report=fasta) from NCBI. These are provided here; [`NC_001422.1`](./examples/cov/NC_001422.1.fasta) and [`OR148954.1`](./examples/oligo/OR148954.1.fasta).
+Download [`NC_001422.1`](https://www.ncbi.nlm.nih.gov/nuccore/NC_001422.1?report=fasta) and [`OR148954.1`](https://www.ncbi.nlm.nih.gov/nuccore/OR148954.1?report=fasta) from NCBI. These are provided here; [`NC_001422.1`](./examples/cov/NC_001422.1.fasta) and [`OR148954.1`](./examples/cov/OR148954.1.fasta).
 
 Generate reads using [InSilicoSeq](https://insilicoseq.readthedocs.io/en/latest/) sequencing simulator. We will generate MiSeq reads with 50x coverage from `NC_001422.1` and 100x coverage from `OR148954.1` (The `coverage.txt` file can be found [here](./examples/cov/coverage.txt)). The generated read files are provided here; [`reads_R1.fastq`](./examples/cov/reads_R1.fastq) and [`reads_R2.fastq`](./examples/cov/reads_R2.fastq).
 
