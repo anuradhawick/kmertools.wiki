@@ -7,3 +7,4 @@
 * [Coverage](./Coverage-computations)
 * [Minimisers](./Minimiser-computations)
 * [K-mer counter](./K-mer-counter)
+* [Python bindings](./Python-bindings)

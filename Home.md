@@ -46,6 +46,7 @@ Options:
 2. [Coverage computations (`cov`)](./Coverage-computations)
 3. [Minimiser computations (`min`)](./Minimiser-computations)
 4. [K-mer counting (`ctr`)](./K-mer-counter)
+5. [Python bindings (`pykmertools`)](./Python-bindings)
 
 # Citations
 
