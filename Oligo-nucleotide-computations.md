@@ -21,25 +21,28 @@ Options:
 
   -k, --k-size <K_SIZE>
           Set k-mer size
-          
+
           [default: 3]
+
+  -r, --raw-count
+          Raw counts
 
   -p, --preset <PRESET>
           Output type to write
-          
-          [default: spc]
 
           Possible values:
           - csv: Comma separated format
           - tsv: Tab separated format
           - spc: Space separated format
 
+          [default: spc]
+
   -H, --header
           Include header (with k-mer in ACGT format)
 
   -t, --threads <THREADS>
           Thread count for computations 0=auto
-          
+
           [default: 0]
 
   -h, --help
@@ -48,9 +51,9 @@ Options:
 
 ## Notes
 
-* K-mers are computed by retaining the lexicographically minumum k-mer and its reverse compliment.
-* Counts are normalised by the total number of valid k-mers of the sequence
-* Invalid k-mers are non ACGT letters k-mers (ACCN, AWCT, etc). Such windows are ignored automatically.
+- K-mers are computed by retaining the lexicographically minumum k-mer and its reverse compliment.
+- Counts are normalised by the total number of valid k-mers of the sequence
+- Invalid k-mers are non ACGT letters k-mers (ACCN, AWCT, etc). Such windows are ignored automatically.
 
 ## Options
 
@@ -86,13 +89,17 @@ df = pd.read_csv('output.kmers', index=None)
 
 K-mer sizes between 3 and 7 are allowed. Note that larger k-mers results in very large outputs. The shape of the resulting vector will be;
 
-* For even k sizes
+- For even k sizes
 
 $$|N| = \frac{4^k + 4^{\frac{k}{2}}}{2}$$
 
-* For odd k sizes
+- For odd k sizes
 
 $$|N| = \frac{4^k}{2}$$
+
+### Raw-count
+
+This option skips the computation of counts for minimum complement k-mer. Using this changes the header to output all possible k-mers in ACGT format.
 
 ### Counts
 
@@ -100,7 +107,7 @@ This option disables normalisation and returns the array of k-mer counts. This i
 
 ## Example application
 
-### K-mer count comparison of bacteria *Enterococcus faecalis* and *Pseudomonas aeruginosa*
+### K-mer count comparison of bacteria _Enterococcus faecalis_ and _Pseudomonas aeruginosa_
 
 Download [`NZ_CP050491.1`](https://www.ncbi.nlm.nih.gov/nuccore/NZ_CP050491.1?report=fasta) and [`CP007224.1`](https://www.ncbi.nlm.nih.gov/nuccore/CP007224.1?report=fasta) from NCBI. These are provided here; [`NZ_CP050491.1`](./examples/oligo/NZ_CP050491.1.fasta.gz) and [`CP007224.1`](./examples/oligo/CP007224.1.fasta.gz).
 
