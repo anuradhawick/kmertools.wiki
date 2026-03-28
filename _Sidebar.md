@@ -8,3 +8,5 @@
 * [Minimisers](./Minimiser-computations)
 * [K-mer counter](./K-mer-counter)
 * [Python bindings](./Python-bindings)
+  * [Python bindings reference](./Python-bindings-Reference)
+  * [Python bindings examples](./Python-bindings-Examples)

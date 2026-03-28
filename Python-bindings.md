@@ -1,66 +1,41 @@
-# Kmertools Python Bindings
+# Python bindings (`pykmertools`)
 
 ## Overview
 
-When you install `kmertools` from BioConda or PyPI now python bindings are available in the installed python environment. The package name inside python is `pykmertools` and you can use it as follows.
+`kmertools` exposes Python bindings through the module `pykmertools`.
+The public API is exported from `kmertools/conda/src/lib.rs` and includes:
+
+- `OligoComputer`
+- `CgrComputer`
+- `KmerGenerator`
+- `MinimiserGenerator`
+- `utils` (`to_numeric`, `to_acgt`)
+
+These bindings are available when you install from:
+
+- `pip install pykmertools`
+- `conda install -c bioconda kmertools`
+
+## Quick start
 
 ```python
->>> import pykmertools as kt
->>> print(kt.__doc__)
-Pykmertools: kmertools python wrapper
-Modules:
-    OligoComputer      - computing oligonucleotide frequency vectors
-                         from DNA sequences
-    CgrComputer        - computing chaos game representations
-                          for DNA sequences
-    KmerGenerator      - an iterator object to generate k-mers
-                         as (forward, reverse) numeric kmer tuples
-    MinimiserGenerator - an iterator object to iterate minimisers
-                         as (kmer, start, end) numeric minimiser tuples
-    utils              - utility functions
+import pykmertools as kt
+from pykmertools import utils as ktutils
+
+print(kt.__doc__)
+print(ktutils.to_numeric("ACGTT"))  # (111, 27)
+print(ktutils.to_acgt(111, 5))      # ACGTT
 ```
+
+## API guide
+
+- Detailed API reference: [Python bindings reference](./Python-bindings-Reference)
+- Runnable examples: [Python bindings examples](./Python-bindings-Examples)
+- API-based plotting examples (CGR): [Python bindings examples](./Python-bindings-Examples)
 
 ## Notes
 
-You can use utility functions as follows.
-
-```python
-from pykmertools import utils as ktutils
-
-
-def test_to_acgt():
-    kmer_1 = ktutils.to_acgt(111, 5)
-    kmer_2 = ktutils.to_acgt(27, 5)
-
-    assert kmer_1 == "ACGTT"
-    assert kmer_2 == "AACGT"
-
-
-def test_to_numeric():
-    kmer_1, kmer_2 = ktutils.to_numeric("ACGTT")
-
-    assert kmer_1 == 111
-    assert kmer_2 == 27
-```
-
-## Example application
-
-### TBD
-
-
-```python
-# TODO
-```
-
-Load from python as follows ([script](./examples/cgr/cgr.1.py)).
-
-```python
-# TODO
-```
-
-The scatter plot would be as follows.
-
-<!-- <p align="center">
-  <img src="./examples/cgr/NC_001802.1.cgr.png" width="600"/>
-</p> -->
-
+- DNA alphabet handling is mostly `A/C/G/T/U` (case-insensitive).
+- `CgrComputer` is strict and raises `ValueError` on invalid bases.
+- `KmerGenerator`, `MinimiserGenerator`, and `OligoComputer` skip windows crossing ambiguous bases.
+- `utils.to_numeric(kmer)` currently enforces `len(kmer) <= 32`.
