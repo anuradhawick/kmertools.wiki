@@ -1,0 +1,4 @@
+interface:
+  display_name: "kmertools Python Wiki"
+  short_description: "Maintain Python binding wiki docs"
+  default_prompt: "Audit pykmertools docs and run a final coherence-review agent pass before completion."
